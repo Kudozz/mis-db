@@ -1,0 +1,187 @@
+/* frontend\src\theme.css */
+:root {
+  --bg: #0a1628; --panel: #10233f; --line: #1c3a63;
+  --text: #e6f0ff; --muted: #8aa4c8; --accent: #f26b4a; --danger: #f87171;
+  --font: system-ui, sans-serif; --size: 15px; --radius: 8px; --pad: 16px;
+}
+* { 
+  box-sizing: border-box; 
+}
+
+
+* {
+  font-family: "Cousine", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h1 {
+  font-size: 40px;
+}
+
+body { 
+  padding-bottom: 10rem;
+  margin: 0; 
+  background: var(--bg); 
+  background-image: linear-gradient(rgb(4, 9, 20, 0.76), rgba(15, 25, 37, 0.71), rgba(15, 25, 37, 0.71)),  url('./public/ca.jpg');
+  background-size: cover;       /* Scales the image to fill the entire container */
+  background-position: center;  /* Keeps the center of the image visible */
+  background-repeat: no-repeat; /* Prevents the image from tiling */
+  color: var(--text); 
+  font: var(--size) var(--font); 
+}
+
+.nav { 
+  display: flex; 
+  justify-content: space-between;
+  align-items: center; 
+  padding: var(--pad); 
+  background: var(--panel);
+  border-bottom: 2px solid var(--accent); 
+}
+
+.wrap { 
+  display: grid; 
+  gap: var(--pad); 
+  padding: var(--pad); 
+  max-width: 1100px; 
+  margin: auto; 
+}
+
+.card { 
+  background: var(--panel); 
+  border: 1px solid var(--line); 
+  border-radius: var(--radius); 
+  padding: var(--pad); 
+  overflow-x: auto; 
+}
+
+.asimovian-regular {
+  font-family: "Asimovian", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.cousine-regular {
+  font-family: "Cousine", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.card h2 {
+  font-family: "Asimovian", sans-serif;
+  font-weight: 400;
+  font-style: normal; 
+  margin: 0 0 10px; 
+  color: var(--accent); 
+}
+
+.login { 
+  max-width: 340px; 
+  margin-top: 10%;
+  margin-bottom: 10%;
+  margin-right: 10%; 
+  margin-left: auto;
+}
+
+.loginSignupCard {
+  background-color: rgba(205, 205, 205, 0.1);
+  padding: 10px 30px; 
+  padding-bottom: 10%;
+  border: none; 
+}
+
+.login input {
+  margin: 5px 0px;
+  background-color: rgba(15, 25, 37, 0.71);
+  border: none; 
+}
+
+.login h2 {
+  font-size: 40px;
+  margin: 20px 0px;
+  color: #0093e7;
+  text-shadow: 1px 1px 10px rgba(3, 18, 37, 1);
+}
+
+.login button {
+  background-color: rgba(0, 147, 231, 0.4);
+  margin-left: 1%;
+  box-shadow: none;
+  margin: 1px 1%;
+  padding: 10px 20px;  
+}
+
+.login input:focus {
+  outline: none;
+}
+
+.login a {
+  text-decoration: none;
+  color: #0093e7;
+  margin: 40px 2px;
+}
+
+table { 
+  width: 100%; 
+  border-collapse: collapse; 
+}
+
+th, td { 
+  text-align: left; 
+  padding: 6px; 
+  border-bottom: 1px solid var(--line); 
+}
+
+th { 
+  color: var(--muted); 
+  font-weight: normal; 
+}
+
+input, select, button { 
+  background: var(--bg); 
+  color: var(--text); 
+  border: 1px solid var(--line); 
+  border-radius: var(--radius); 
+  padding: 8px; font: inherit; 
+}
+
+button { 
+  --hover-shadows: 16px 16px 33px #0c1d36, -16px -16px 33px #0c1d36;
+  --hightlight: rgb(98, 190, 255);
+  font-weight: bold;
+  letter-spacing: 0.1em;
+  border: none;
+  border-radius: 1.1em;   
+  background-color: var(--accent);
+  cursor: pointer;
+  color: white;
+  padding: 0.8em 1.3em;
+  margin-left: 1em; 
+  transition: box-shadow ease-in-out 0.3s, background-color ease-in-out 0.1s,
+    letter-spacing ease-in-out 0.1s, transform ease-in-out 0.1s;
+  box-shadow: 13px 13px 10px #0c1d36, -13px -13px 10px #0c1d35;
+}
+
+button:hover {
+  box-shadow: var(--hover-shadows);
+}
+
+button:active {
+  box-shadow: var(--hover-shadows), var(--highlight) 0px 0px 30px 5px;
+  background-color: var(--hightlight);
+  transform: scale(0.95);
+}
+
+
+.row { 
+  display: flex; 
+  gap: 8px; 
+  flex-wrap: wrap; 
+  align-items: center; 
+  margin-top: 8px; 
+}
+
+.low { 
+  color: var(--danger); 
+}
