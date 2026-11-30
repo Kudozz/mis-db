@@ -1,0 +1,1 @@
+// backend\models\inquiryModel.js
