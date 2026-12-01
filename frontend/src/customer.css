@@ -28,7 +28,7 @@ button.btn-ghost:hover { border-color: var(--accent); }
 .page-head p { margin: 4px 0 0; }
 
 /* ---------- dashboard cards ---------- */
-.dash-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(440px, 1fr)); gap: calc(var(--pad) * 1.25); }
+.dash-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(600px, 1fr)); gap: calc(var(--pad) * 1.25); }
 @media (max-width: 520px) { .dash-grid { grid-template-columns: 1fr; } }
 
 .dash-card {
@@ -45,7 +45,7 @@ button.btn-ghost:hover { border-color: var(--accent); }
 /* dark gradient over the left side, fading out before the middle of the card */
 .dash-card::before {
   content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
-  background: linear-gradient(90deg, #040b16 0%, var(--bg) 20%, rgba(16, 35, 63, .92) 30%, rgba(16, 35, 63, 0) 48%);
+  background: linear-gradient(90deg, #040b16 0%, var(--bg) 20%, rgba(16, 35, 63, .92) 30%, rgba(45, 62, 89, 0) 48%);
 }
 .dash-card__head {
   position: relative; z-index: 2; width: 42%; flex-shrink: 0;
